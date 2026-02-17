@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ASPNETCoreWebAPI_IntegrationTesting.Api/ASPNETCoreWebAPI_IntegrationTesting.Api.csproj" />
+  <Project Path="ASPNETCoreWebAPI_IntegrationTesting.Tests/ASPNETCoreWebAPI_IntegrationTesting.Tests.csproj" />
+</Solution>
